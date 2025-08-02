@@ -39,11 +39,12 @@ function Home() {
         <div className='w-full py-8'>
             <Container>
                 <div className='flex flex-wrap'>
-                    {posts.map((post) => (
+                    {posts.map((post) =>  post.status === "active" ? (
                         <div key={post.$id} className='p-2 w-1/4'>
                             <Postcard {...post} />
                         </div>
-                    ))}
+                        ):null
+                    )}
                 </div>
             </Container>
         </div>

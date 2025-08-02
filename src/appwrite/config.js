@@ -89,8 +89,7 @@ export class Service{
             return null
         }
     }
-    
-    //file upload service
+
     async uploadFile(file){
         try {
             return await this.bucket.createFile(
