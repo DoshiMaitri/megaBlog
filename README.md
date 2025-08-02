@@ -30,12 +30,12 @@
 
 1. **Clone the repo**
 
-git clone https://github.com/YourUsername/megaBlog.git
-cd megaBlog
+    git clone https://github.com/YourUsername/megaBlog.git
+    cd megaBlog
 
 2. **Install dependencies**
 
-npm install
+    npm install
 
 3. **Configure Appwrite**
 
@@ -47,17 +47,16 @@ npm install
   * User Authentication
   * Permissions (read/write access)
 * Add your Appwrite config :
-
-export default {
-  appwriteUrl: "YOUR_APPWRITE_ENDPOINT",
-  appwriteProjectId: "YOUR_PROJECT_ID",
-  appwriteDatabaseId: "YOUR_DATABASE_ID",
-  appwriteCollectionId: "YOUR_COLLECTION_ID"
-};
+    export default {
+        appwriteUrl: "YOUR_APPWRITE_ENDPOINT",
+        appwriteProjectId: "YOUR_PROJECT_ID",
+        appwriteDatabaseId: "YOUR_DATABASE_ID",
+        appwriteCollectionId: "YOUR_COLLECTION_ID"
+    };
 
 4. **Run the app**
 
-npm run dev
+    npm run dev
 
 ---
 
